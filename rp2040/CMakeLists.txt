@@ -13,7 +13,7 @@ set(OUTPUT_DATA_PIN 14)
 set(SECOND_SEGMENT_INDEX 119)
 
 # If multi-segment is used and it's reversed, set this option to ON to enable reversing
-set(SECOND_SEGMENT_REVERSED OFF)
+set(SECOND_SEGMENT_REVERSED ON)
 
 # HyperSPI communication interface with Raspberry Pi
 set(OUTPUT_SPI_DATA_PIN 4)
